@@ -1,0 +1,11 @@
+{
+  "itemGroup.ghostprank.main": "ผีป่วน",
+  "item.ghostprank.ectoplasm": "ของเหลวผี",
+  "item.ghostprank.ghost_diary": "สมุดบันทึกผี",
+  "item.ghostprank.haunted_lantern": "ตะเกียงผีสิง",
+  "item.ghostprank.ghost_sword": "ดาบผีกวน",
+  "item.ghostprank.prank_ghost_spawn_egg": "ไข่เสก ผีป่วน",
+  "item.ghostprank.boss_ghost_spawn_egg": "ไข่เสก ราชาผีจอมกวน",
+  "entity.ghostprank.prank_ghost": "ผีป่วน",
+  "entity.ghostprank.boss_ghost": "ราชาผีจอมกวน"
+}

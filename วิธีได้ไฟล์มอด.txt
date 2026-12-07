@@ -1,0 +1,14 @@
+วิธีที่ง่ายสุด (ไม่ต้องลงโปรแกรม ใช้ GitHub บิลด์ให้ ฟรี)
+1. สมัคร/เข้าสู่ระบบ github.com แล้วสร้าง repository ใหม่ (New repository)
+2. แตกไฟล์ zip นี้ แล้วลากไฟล์ทั้งหมดในโฟลเดอร์ ghostprank อัปโหลดขึ้น repo
+   (ต้องรวมโฟลเดอร์ .github ด้วย ถ้ามองไม่เห็นให้เปิด "แสดงไฟล์ที่ซ่อน")
+3. เข้าแท็บ Actions รอประมาณ 3-5 นาทีจนขึ้นติ๊กเขียว
+4. กดเข้ารอบล่าสุด เลื่อนลงล่างสุดที่ Artifacts กดโหลด "ghostprank-mod"
+5. แตก zip จะได้ ghostprank-1.0.0.jar
+   (ไม่ต้องเอา -sources.jar ถ้ามี)
+
+วิธีเล่น
+- ติดตั้ง Fabric Loader สำหรับ Minecraft 1.20.1 (fabricmc.net)
+- โหลด Fabric API 0.92.2+1.20.1 (modrinth.com/mod/fabric-api)
+- ใส่ทั้ง Fabric API และ ghostprank-1.0.0.jar ในโฟลเดอร์ .minecraft/mods
+- เปิดเกมด้วยโปรไฟล์ Fabric 1.20.1

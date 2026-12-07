@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostprank",
+  "version": "${version}",
+  "name": "ผีป่วน (Prank Ghosts)",
+  "description": "มอดผีสายกวน ตลก ตกใจเบาๆ มีเนื้อเรื่องและบอส",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ghostprank.GhostPrank"],
+    "client": ["com.ghostprank.client.GhostPrankClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

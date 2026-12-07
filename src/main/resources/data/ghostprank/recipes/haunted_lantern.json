@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["EEE", "ELE", "EEE"],
+  "key": { "E": { "item": "ghostprank:ectoplasm" }, "L": { "item": "minecraft:soul_lantern" } },
+  "result": { "item": "ghostprank:haunted_lantern" }
+}
